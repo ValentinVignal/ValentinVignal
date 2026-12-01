@@ -19,32 +19,32 @@
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=valentinvignal&theme=darkhub" alt="valentinvignal" /></a> </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C045%20hrs%2017%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C053%20hrs%2021%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-54%20hrs%2012%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-55%20hrs%2021%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.88%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.92%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                10195 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.89 % 
-🌆 Daytime                13636 commits       ██████░░░░░░░░░░░░░░░░░░░   22.59 % 
-🌃 Evening                17764 commits       ███████░░░░░░░░░░░░░░░░░░   29.43 % 
-🌙 Night                  18756 commits       ████████░░░░░░░░░░░░░░░░░   31.08 % 
+🌞 Morning                10272 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
+🌆 Daytime                13754 commits       ██████░░░░░░░░░░░░░░░░░░░   22.59 % 
+🌃 Evening                17974 commits       ███████░░░░░░░░░░░░░░░░░░   29.52 % 
+🌙 Night                  18886 commits       ████████░░░░░░░░░░░░░░░░░   31.02 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   6508 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.78 % 
-Tuesday                  11170 commits       █████░░░░░░░░░░░░░░░░░░░░   18.51 % 
-Wednesday                11538 commits       █████░░░░░░░░░░░░░░░░░░░░   19.12 % 
-Thursday                 12162 commits       █████░░░░░░░░░░░░░░░░░░░░   20.15 % 
-Friday                   7334 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
-Saturday                 7360 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
-Sunday                   4279 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
+Monday                   6600 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
+Tuesday                  11278 commits       █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
+Wednesday                11655 commits       █████░░░░░░░░░░░░░░░░░░░░   19.14 % 
+Thursday                 12269 commits       █████░░░░░░░░░░░░░░░░░░░░   20.15 % 
+Friday                   7399 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
+Saturday                 7404 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
+Sunday                   4281 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.03 % 
 ```
 
 
@@ -54,32 +54,61 @@ Sunday                   4279 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-Dart                     2 mins              █████████████████████████   100.00 % 
+Dart                     3 hrs               █████████░░░░░░░░░░░░░░░░   35.70 % 
+Bash                     2 hrs 3 mins        ██████░░░░░░░░░░░░░░░░░░░   24.38 % 
+YAML                     41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+JSON                     39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
+Other                    24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
 
 🔥 Editors: 
-VS Code                  2 mins              █████████████████████████   100.00 % 
+VS Code                  7 hrs 47 mins       ███████████████████████░░   92.22 % 
+Copilot CLI              35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+Claude Code              4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
+Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-flutter__packages        2 mins              █████████████████████████   100.00 % 
+dataworks                7 hrs 13 mins       █████████████████████░░░░   85.54 % 
+portfolio                58 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
+Unknown Project          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
+flutter                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+advent-of-code           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 
 💻 Operating System: 
-Mac                      2 mins              █████████████████████████   100.00 % 
+Mac                      8 hrs 26 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 1 hr 8 mins (13.6%)
+
+✍️ 20 lines written by AI, 526 lines written by hand (3.66% AI-written)
+
+🔤 296,269 Input Tokens, 8,968 Output Tokens
+
+💵 $1.59 Estimated AI Cost This Week
+
+🧠 9 AI Sessions, 31 AI Prompts
+
+GPT                      32 lines            █████████████████████████   100.00 % 
+Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 3.66% of written lines came from AI
+📝 Concise Prompter — average 344 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🔍 Hands-On Reviewer — 96.16% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
 
 ```text
-Dart                     20 repos            ████████░░░░░░░░░░░░░░░░░   30.30 % 
-Rust                     4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
-Shell                    4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
-C++                      3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
-JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+Dart                     18 repos            ███████░░░░░░░░░░░░░░░░░░   28.12 % 
+Rust                     4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+Shell                    4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+C++                      3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.69 % 
+JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
 ```
 
 
