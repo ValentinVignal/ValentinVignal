@@ -23,28 +23,28 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-67%20hrs%2052%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-28-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.01%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.12%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                10588 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
-🌆 Daytime                13928 commits       ██████░░░░░░░░░░░░░░░░░░░   22.41 % 
-🌃 Evening                18157 commits       ███████░░░░░░░░░░░░░░░░░░   29.21 % 
-🌙 Night                  19485 commits       ████████░░░░░░░░░░░░░░░░░   31.35 % 
+🌞 Morning                10882 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
+🌆 Daytime                14220 commits       ██████░░░░░░░░░░░░░░░░░░░   22.44 % 
+🌃 Evening                18406 commits       ███████░░░░░░░░░░░░░░░░░░   29.04 % 
+🌙 Night                  19872 commits       ████████░░░░░░░░░░░░░░░░░   31.35 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   6656 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
-Tuesday                  11583 commits       █████░░░░░░░░░░░░░░░░░░░░   18.63 % 
-Wednesday                11923 commits       █████░░░░░░░░░░░░░░░░░░░░   19.18 % 
-Thursday                 12519 commits       █████░░░░░░░░░░░░░░░░░░░░   20.14 % 
-Friday                   7566 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-Saturday                 7588 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
-Sunday                   4323 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+Monday                   6780 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
+Tuesday                  11839 commits       █████░░░░░░░░░░░░░░░░░░░░   18.68 % 
+Wednesday                12166 commits       █████░░░░░░░░░░░░░░░░░░░░   19.20 % 
+Thursday                 12800 commits       █████░░░░░░░░░░░░░░░░░░░░   20.20 % 
+Friday                   7715 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
+Saturday                 7729 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
+Sunday                   4351 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.86 % 
 ```
 
 
@@ -54,50 +54,49 @@ Sunday                   4323 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-Dart                     9 hrs 8 mins        █████████████░░░░░░░░░░░░   51.99 % 
-TypeScript               4 hrs 49 mins       ███████░░░░░░░░░░░░░░░░░░   27.45 % 
-YAML                     1 hr 10 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.73 % 
-JSON                     50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
-Markdown                 48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 % 
+TypeScript               5 hrs 59 mins       ██████████░░░░░░░░░░░░░░░   41.54 % 
+Dart                     5 hrs 52 mins       ██████████░░░░░░░░░░░░░░░   40.75 % 
+JSON                     48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+YAML                     40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
+Markdown                 27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
 
 🔥 Editors: 
-VS Code                  15 hrs 32 mins      ██████████████████████░░░   88.48 % 
-Copilot CLI              1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
-Claude Code              59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
+VS Code                  12 hrs 23 mins      █████████████████████░░░░   85.96 % 
+Claude Code              1 hr 48 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
+Copilot CLI              12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
 
 🐱‍💻 Projects: 
-dataworks                12 hrs 6 mins       █████████████████░░░░░░░░   68.93 % 
-advent-of-code           2 hrs 59 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.07 % 
-flutter_packages         2 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.95 % 
-flutter                  10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
-mockingjay               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+dataworks                9 hrs 37 mins       █████████████████░░░░░░░░   66.86 % 
+advent-of-code           3 hrs 54 mins       ███████░░░░░░░░░░░░░░░░░░   27.13 % 
+flutter_packages         45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+mockingjay               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
+flutter                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 💻 Operating System: 
-Mac                      17 hrs 34 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 24 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 52 mins (22.02%)
+⏱ AI Coding Time: 3 hrs 7 mins (21.69%)
 
-✍️ 1,317 lines written by AI, 1,689 lines written by hand (43.81% AI-written)
+✍️ 2,011 lines written by AI, 2,599 lines written by hand (43.62% AI-written)
 
-🔤 1,417,695 Input Tokens, 172,018 Output Tokens
+🔤 1,239,030 Input Tokens, 164,941 Output Tokens
 
-💵 $16.60 Estimated AI Cost This Week
+💵 $12.59 Estimated AI Cost This Week
 
-🧠 13 AI Sessions, 56 AI Prompts
+🧠 10 AI Sessions, 40 AI Prompts
 
-Opus                     1,132 lines         █████████████████████░░░░   85.18 % 
-GPT                      184 lines           ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
-Code                     13 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
+Opus                     1,883 lines         ███████████████████████░░   93.13 % 
+GPT                      139 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 43.81% of written lines came from AI
-📄 Detailed Prompter — average 613 characters per prompt
+⚖️ Balanced with AI — 43.62% of written lines came from AI
+📄 Detailed Prompter — average 786 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 78.67% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 73.43% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
