@@ -54,45 +54,44 @@ Sunday                   4323 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-TypeScript               2 hrs 42 mins       █████████████░░░░░░░░░░░░   50.13 % 
-Dart                     1 hr 54 mins        █████████░░░░░░░░░░░░░░░░   35.30 % 
-YAML                     31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.64 % 
-Python                   7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
-Other                    6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+TypeScript               1 hr 24 mins        ███████████████████████░░   90.90 % 
+Other                    6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.34 % 
+Protocol Buffer          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+Dart                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 45 mins       █████████████████░░░░░░░░   69.36 % 
-Claude Code              1 hr 39 mins        ████████░░░░░░░░░░░░░░░░░   30.64 % 
+Claude Code              55 mins             ███████████████░░░░░░░░░░   59.82 % 
+VS Code                  37 mins             ██████████░░░░░░░░░░░░░░░   40.18 % 
 
 🐱‍💻 Projects: 
-dataworks                4 hrs 11 mins       ███████████████████░░░░░░   77.46 % 
-advent-of-code           1 hr 3 mins         █████░░░░░░░░░░░░░░░░░░░░   19.64 % 
-flutter                  9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
+dataworks                1 hr 30 mins        ████████████████████████░   97.31 % 
+advent-of-code           2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+flutter                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 💻 Operating System: 
-Mac                      5 hrs 24 mins       █████████████████████████   100.00 % 
+Mac                      1 hr 33 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 5 mins (38.53%)
+⏱ AI Coding Time: 1 hr 12 mins (77.71%)
 
-✍️ 602 lines written by AI, 436 lines written by hand (58.0% AI-written)
+✍️ 555 lines written by AI, 16 lines written by hand (97.2% AI-written)
 
-🔤 902,703 Input Tokens, 92,353 Output Tokens
+🔤 765,686 Input Tokens, 65,084 Output Tokens
 
-💵 $9.67 Estimated AI Cost This Week
+💵 $7.69 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 38 AI Prompts
+🧠 5 AI Sessions, 19 AI Prompts
 
-Opus                     628 lines           █████████████████████████   100.00 % 
+Opus                     581 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 58.0% of written lines came from AI
-📝 Concise Prompter — average 359 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 60.3% of changed lines were hand-edited
+🤖 AI-Driven — 97.2% of written lines came from AI
+📄 Detailed Prompter — average 605 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 4.13% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
