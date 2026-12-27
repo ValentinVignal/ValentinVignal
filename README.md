@@ -19,9 +19,9 @@
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=valentinvignal&theme=darkhub" alt="valentinvignal" /></a> </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C107%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C107%20hrs%2056%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-70%20hrs%2052%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-71%20hrs%2013%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -31,16 +31,16 @@
 
 ```text
 🌞 Morning                10588 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
-🌆 Daytime                13931 commits       ██████░░░░░░░░░░░░░░░░░░░   22.41 % 
-🌃 Evening                18170 commits       ███████░░░░░░░░░░░░░░░░░░   29.22 % 
+🌆 Daytime                13930 commits       ██████░░░░░░░░░░░░░░░░░░░   22.40 % 
+🌃 Evening                18169 commits       ███████░░░░░░░░░░░░░░░░░░   29.22 % 
 🌙 Night                  19487 commits       ████████░░░░░░░░░░░░░░░░░   31.34 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   6659 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
+Monday                   6658 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
 Tuesday                  11587 commits       █████░░░░░░░░░░░░░░░░░░░░   18.64 % 
-Wednesday                11930 commits       █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
+Wednesday                11929 commits       █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
 Thursday                 12520 commits       █████░░░░░░░░░░░░░░░░░░░░   20.14 % 
 Friday                   7568 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
 Saturday                 7589 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
@@ -54,41 +54,41 @@ Sunday                   4323 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-TypeScript               1 hr 22 mins        █████████████████████████   98.11 % 
-Protocol Buffer          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
-Dart                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+TypeScript               1 hr 2 mins         ██████████████████████░░░   89.13 % 
+Dart                     7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.78 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 
 🔥 Editors: 
-Claude Code              49 mins             ███████████████░░░░░░░░░░   59.02 % 
-VS Code                  34 mins             ██████████░░░░░░░░░░░░░░░   40.98 % 
+Claude Code              48 mins             █████████████████░░░░░░░░   69.55 % 
+VS Code                  21 mins             ████████░░░░░░░░░░░░░░░░░   30.45 % 
 
 🐱‍💻 Projects: 
-dataworks                1 hr 23 mins        █████████████████████████   100.00 % 
+dataworks                1 hr 9 mins         █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      1 hr 23 mins        █████████████████████████   100.00 % 
+Mac                      1 hr 9 mins         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 5 mins (78.15%)
+⏱ AI Coding Time: 49 mins (70.75%)
 
-✍️ 555 lines written by AI, 8 lines written by hand (98.58% AI-written)
+✍️ 1,076 lines written by AI, 4 lines written by hand (99.63% AI-written)
 
-🔤 606,453 Input Tokens, 59,465 Output Tokens
+🔤 556,843 Input Tokens, 57,480 Output Tokens
 
-💵 $6.79 Estimated AI Cost This Week
+💵 $5.61 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 15 AI Prompts
+🧠 4 AI Sessions, 8 AI Prompts
 
-Opus                     581 lines           █████████████████████████   100.00 % 
+Opus                     1,083 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.58% of written lines came from AI
-📄 Detailed Prompter — average 745 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 2.84% of changed lines were hand-edited
+🤖 AI-Driven — 99.63% of written lines came from AI
+📄 Detailed Prompter — average 1,097 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.73% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
