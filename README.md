@@ -19,9 +19,9 @@
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=valentinvignal&theme=darkhub" alt="valentinvignal" /></a> </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C108%20hrs%2034%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C109%20hrs%206%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-71%20hrs%2055%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-72%20hrs%2037%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -54,44 +54,44 @@ Sunday                   4323 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-TypeScript               1 hr 1 min          █████████████░░░░░░░░░░░░   52.10 % 
-Dart                     23 mins             █████░░░░░░░░░░░░░░░░░░░░   19.64 % 
-Other                    19 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
-YAML                     13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+Other                    48 mins             ████████░░░░░░░░░░░░░░░░░   33.05 % 
+TypeScript               46 mins             ████████░░░░░░░░░░░░░░░░░   31.28 % 
+Dart                     38 mins             ███████░░░░░░░░░░░░░░░░░░   26.23 % 
+YAML                     13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🔥 Editors: 
-Claude Code              1 hr 29 mins        ███████████████████░░░░░░   75.52 % 
-VS Code                  28 mins             ██████░░░░░░░░░░░░░░░░░░░   24.48 % 
+Claude Code              1 hr 44 mins        ██████████████████░░░░░░░   70.91 % 
+VS Code                  42 mins             ███████░░░░░░░░░░░░░░░░░░   29.09 % 
 
 🐱‍💻 Projects: 
-dataworks                1 hr 56 mins        █████████████████████████   98.71 % 
-advent-of-code           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
+dataworks                2 hrs 25 mins       █████████████████████████   98.96 % 
+advent-of-code           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
 
 💻 Operating System: 
-Mac                      1 hr 58 mins        █████████████████████████   100.00 % 
+Mac                      2 hrs 27 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 30 mins (76.56%)
+⏱ AI Coding Time: 1 hr 45 mins (71.75%)
 
-✍️ 1,079 lines written by AI, 4 lines written by hand (99.63% AI-written)
+✍️ 852 lines written by AI, 6 lines written by hand (99.3% AI-written)
 
-🔤 864,645 Input Tokens, 95,812 Output Tokens
+🔤 1,016,995 Input Tokens, 89,264 Output Tokens
 
-💵 $8.13 Estimated AI Cost This Week
+💵 $7.67 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 14 AI Prompts
+🧠 9 AI Sessions, 17 AI Prompts
 
-Opus                     1,086 lines         █████████████████████████   100.00 % 
+Opus                     852 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.63% of written lines came from AI
-📄 Detailed Prompter — average 1,118 characters per prompt
+🤖 AI-Driven — 99.3% of written lines came from AI
+📄 Detailed Prompter — average 1,318 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.91% of changed lines were hand-edited
+🚀 High AI Trust — 1.62% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
